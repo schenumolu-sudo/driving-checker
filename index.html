@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Driving Checker
+        </title>
+        <style>
+            body{
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/035/728/842/small_2x/drive-safely-concept-the-driver-s-hands-on-the-steering-wheel-billboard-informating-about-speed-limit-view-of-the-road-from-car-interior-inside-car-driver-illustration-in-flat-style-vector.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1{
+    background-color: white;
+    color: green;
+}
+div{
+    background-color: teal;
+    width: 60%;
+    padding: 15px;
+    border-radius: 10px;
+}
+button{
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+}
+        </style>
+    </head>
+    <body>
+        <center>
+        <h1> Driving Allowance </h1>
+        <div>
+            <label> Enter Your Age </label>
+            <br>
+            <br>
+            <input type="number" id="input">
+            <br>
+            <br>
+            <button onclick="checkDriving()"> Check Allowance </button>
+            <h2 id="output"> </h2>
+        </div>
+        </center>
+        <script>
+            function checkDriving(){
+                let age = document.getElementById("input").value;
+                if(age >= 18){
+                    document.getElementById("output").innerHTML = "You are allowed to drive";
+                }
+                else{
+                    document.getElementById("output").innerHTML = "You are not allowed to drive"
+                }
+            }
+        </script>
+    </body>
+</html>
